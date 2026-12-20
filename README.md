@@ -2,7 +2,7 @@
 
 **Düşük bağlantılı ve gelişmekte olan bölgeler için, akran eğitmen yetiştiren, ölçülebilir ve çıktıya bağlı ödeme yapan çevrimdışı öncelikli eğitim platformu — çalışan demo.**
 
-> **Canlı demo:** _GitHub Pages yayınlandıktan sonra buraya link eklenecek._
+> **Canlı demo:** https://eneskurtfenerbey-spec.github.io/education-app/
 
 ## Problem
 Gelişmekte olan bölgelerde nitelikli eğitime erişim sınırlı, internet kesintili ve eğitmen sayısı yetersiz. Mevcut çözümler ya sürekli internet gerektirir ya da eğitim kalitesini ölçemez.
